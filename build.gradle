@@ -21,7 +21,7 @@ dependencies {
     implementation 'org.knowm.xchart:xchart:4.0.4'
     implementation 'org.slf4j:slf4j-simple:2.0.20'
     implementation 'io.javalin:javalin:7.3.0'
-    implementation 'org.json:json:20260814'
+    implementation 'org.json:json:20261213'
 }
 
 java {
